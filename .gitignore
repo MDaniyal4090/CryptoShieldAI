@@ -1,6 +1,8 @@
 # Datasets and generated ML outputs
-/data/
-/artifacts/
+/data/*
+!/data/.gitkeep
+/artifacts/*
+!/artifacts/.gitkeep
 
 # Local environment files
 .env
